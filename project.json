@@ -1,0 +1,10 @@
+{
+  "project_id": "proj-005",
+  "name": "followfast",
+  "pipeline": "Validate First",
+  "status": "active",
+  "current_stage": "spec",
+  "buyer": "Solo service business owners",
+  "pain": "Losing deals because manual follow-up is too time-consuming and gets forgotten",
+  "product_idea": "FollowFast — Automated email and SMS lead follow-up tool"
+}
