@@ -3,7 +3,9 @@
   "name": "followfast",
   "pipeline": "Validate First",
   "status": "active",
-  "current_stage": "spec",
+  "current_stage": "launch",
+  "repo": "https://github.com/mjcole76/followfast",
+  "live_url": "https://05-build-cnq62u4rh-marshall-colemans-projects.vercel.app",
   "buyer": "Solo service business owners",
   "pain": "Losing deals because manual follow-up is too time-consuming and gets forgotten",
   "product_idea": "FollowFast — Automated email and SMS lead follow-up tool"
